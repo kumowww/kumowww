@@ -43,11 +43,11 @@ Hands-on experience with UI and API testing, Selenium, pytest, JUnit 5, Postman,
 Retraining in Application Development (IHK), GPB Berlin — 2024–2026.  
 Theoretical phase completed; internship not completed and no qualification obtained.
 
-## Languages
+## Most Used Languages
 
-- German: C1
-- English: B2
-- Russian: Native
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kumowww&langs_count=10&layout=compact&theme=dark" alt="Top Langs" width="42%" />
+</p>
 
 ## Connect
 
