@@ -36,7 +36,7 @@ Hands-on experience with UI and API testing, Selenium, pytest, JUnit 5, Postman,
 - [OCR Screenshot API](https://github.com/kumowww/ocr-screenshot-api) — Node.js, Tesseract.js, Playwright, REST API and GitHub Actions CI
 - [Test Automation Portfolio](https://github.com/kumowww/autotests) — Selenium, pytest, JUnit 5, API testing and GitHub Actions
 - [Laravel Blog Platform](https://github.com/kumowww/laravelblogapplication) — Laravel, Blade, Tailwind CSS, authentication and multilingual support
-- [PC Part Configurator](https://github.com/kumowww/PC-Part-Configurator) — Flask, SQLite and JavaScript compatibility engine
+- [PC Part Configurator](https://github.com/kumowww/PC-Part-Configurator) — Flask, SQLite and JavaScript compatibility engine (think baddest)
 
 ## Education
 
